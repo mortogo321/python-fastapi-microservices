@@ -12,7 +12,7 @@ dependencies = [
   "pydantic==2.13.5",
   "pydantic-settings==2.15.0",
   "redis==8.1.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "python-json-logger==4.2.0",
 ]
 
@@ -20,7 +20,7 @@ dependencies = [
 dev = [
   "pytest==9.1.1",
   "pytest-asyncio==1.4.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "ruff==0.16.9",
   "mypy==2.3.1",
 ]
